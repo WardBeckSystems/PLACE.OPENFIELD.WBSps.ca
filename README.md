@@ -13,4 +13,6 @@ The rack is ten modules: the OPEN FIELD eight wide (M456), the POSITION picked (
 Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`,
 `/api/openfield`) to `wbs-openfield-mix`, with its own AES67 transmitter.
 
+Test procedure and link check: [TEST.md](TEST.md).
+
 Copyright (c) 2026 Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca). All rights reserved.

@@ -1,0 +1,8 @@
+{
+  "views": [
+    {"view": "openfield", "minModules": 3, "models": ["M456", "M456B", "M477"]}
+  ],
+  "api": [
+    {"path": "/api/openfield", "keys": ["venue", "pick", "positions", "master"]}
+  ]
+}
