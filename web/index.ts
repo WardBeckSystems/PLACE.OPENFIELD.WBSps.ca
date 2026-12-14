@@ -18,10 +18,10 @@
  * Why a separate file: each place is its own module repo. Used by: src/app.ts (OpenFieldView).
  */
 
-import { PlaceView } from '../../src/modules/venue/view';
-import type { Place, V3, Draw } from '../../src/modules/venue/set';
-import { textPic } from '../../src/modules/venue/glow-pics';
-import type { Format } from '../../src/modules/venue/client';
+import { PlaceView } from '../../../../src/modules/venue/view';
+import type { Place, V3, Draw } from '../../../../src/modules/venue/set';
+import { textPic } from '../../../../src/modules/venue/glow-pics';
+import type { Format } from '../../../../src/modules/venue/client';
 
 /** The radius and the centre of the field, drawing metres. */
 const R = 12, ZC = 13;
