@@ -8,8 +8,8 @@ out to the tree line: no walls, no room, the listener in the middle facing FRONT
 | Where a position stands | Panned as the [ARENA](https://github.com/WardBeckSystems/PLACE.ARENA.WBSps.ca): the angle round the listener is its direction, the distance how much it is only there. And how far away it stands is how **late** (sound across 50 m of grass at 343 m/s, up to about 0.15 s) and how **quiet** (the inverse distance from 5 m: the tree line 20 dB down) it is heard, shown while it is moved. Moved while it plays, it glides. |
 | How tall it stands | How loud: flat = OFF … +10 dB. |
 
-The rack is ten modules: the OPEN FIELD eight wide (M456), the POSITION picked (M456B) and the MASTER (M477).
-`web/index.ts` is the place; the rack, faces, camera and hand are the XTM's venue kit (`src/modules/venue`). The Audio
+The bucket is ten modules: the OPEN FIELD eight wide (M456), the POSITION picked (M456B) and the MASTER (M477).
+`web/index.ts` is the place; the bucket, faces, camera and hand are the XTM's venue kit (`src/modules/venue`). The Audio
 Tap mixes ([PLACE.STAGE.WBSps.ca](https://github.com/WardBeckSystems/PLACE.STAGE.WBSps.ca) `rust/venues`,
 `/api/openfield`) to `wbs-openfield-mix`, with its own AES67 transmitter.
 
