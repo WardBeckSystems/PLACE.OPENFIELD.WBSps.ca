@@ -52,7 +52,7 @@ const downDecibels = (panAcross: number, panDepth: number) => 20 * Math.log10(Ma
 
 /** The OPEN FIELD place. Why: the venue kit draws and pans from it. */
 export const OPEN_FIELD: Place = {
-  key: 'openfield', name: 'OPEN FIELD', camY: 12, z0: 15, hmax: 3.2, r: 0.5, format0: '5.1',
+  key: 'openfield', name: 'OPEN FIELD', cameraHeight: 12, cameraDepth: 15, hmax: 3.2, radius: 0.5, format0: '5.1',
   fit: [[-RADIUS * 1.25, 0, CENTRE_DEPTH], [RADIUS * 1.25, 0, CENTRE_DEPTH], [0, 4, CENTRE_DEPTH + RADIUS * 1.3], [0, -0.3, CENTRE_DEPTH - RADIUS * 1.1]],
   home: (positionIndex) => (positionIndex < 4 ? ring(positionIndex, 4, 0.2, 0.125) : positionIndex < 10 ? ring(positionIndex - 4, 6, 0.5, 0) : ring(positionIndex - 10, 6, 0.85, 1 / 12)),
   clamp: (panAcross, panDepth) => { const distance = Math.hypot(panAcross, panDepth); return distance > 1 ? [panAcross / distance, panDepth / distance] : [panAcross, panDepth]; },
@@ -60,7 +60,7 @@ export const OPEN_FIELD: Place = {
   fromWorld: (worldAcross, worldDepth) => [worldAcross / RADIUS, (worldDepth - CENTRE_DEPTH) / RADIUS],
   speakers: (format) => AZIMUTHS[format].map(([speakerName, azimuth, channel]) => { const angle = (azimuth * Math.PI) / 180; return [speakerName, Math.sin(angle) * RADIUS * 1.12, 2.2, CENTRE_DEPTH + Math.cos(angle) * RADIUS * 1.12, channel]; }),
   moving: (position) => `${Math.round(lateMilliseconds(position.x, position.y))} ms −${downDecibels(position.x, position.y).toFixed(0)} dB`,
-  drawFloor: ({ g: context, poly: polygon, P: project, c: colours, font, dpr: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
+  drawFloor: ({ context: context, polygon: polygon, project: project, colours: colours, font, pixelRatio: devicePixelRatio, ppm: pixelsPerMetre }: Draw) => {
     // The grass out past the tree line, and the field mown a little shorter.
     polygon(circle(RADIUS * 1.6, 0), colours.floor);
     polygon(circle(RADIUS * 1.02, 0), colours.field);
