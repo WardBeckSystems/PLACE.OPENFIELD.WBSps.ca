@@ -10,7 +10,7 @@
  *                             glides.
  *   how tall it stands        How loud (flat = OFF … +10 decibels).
  *
- * The TAP mixes (PLACE.STAGE.WBSps.ca/rust/venues, /api/openfield) to wbs-openfield-mix. The rack, the faces and the
+ * The TAP mixes (SUB MODULE - PLACE.STAGE.WBSps.ca/rust/venues, /api/openfield) to wbs-openfield-mix. The rack, the faces and the
  * hand are the venue kit (src/modules/venue). This file is the place.
  *
  * Why: the user asked for it (user, 2026-12-08: "another placement called open field").
